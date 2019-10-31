@@ -21,3 +21,5 @@ erl_crash.dump
 
 # Tool versions file
 .tool-versions
+config.bat
+node_modules
